@@ -1,69 +1,44 @@
-# Prerequisites
-*.d
-
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
-
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
+# --- 编译产物 ---
+bin/
+build/
+release/
+debug/
+*.exe
+*.dll
 *.so
 *.dylib
-*.dll
-*.so.*
-
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
 *.a
 *.lib
+*.exp
 
-# Executables
-*.exe
-*.out
-*.app
-
-# Build directories
-build/
-Build/
-build-*/
-
-# CMake generated files
-CMakeFiles/
-CMakeCache.txt
-cmake_install.cmake
+# --- Qt 自动生成文件 ---
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*.pro.user
+*.pro.user.*
 Makefile
-install_manifest.txt
-compile_commands.json
+Makefile.Debug
+Makefile.Release
+.qmake.stash
 
-# Temporary files
-*.tmp
-*.log
-*.bak
+# --- 目标文件 ---
+*.o
+*.obj
+*.moc
+*.rcc
+
+# --- IDE / 编辑器 ---
+.vscode/
+.idea/
 *.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
 
-# vcpkg
-vcpkg_installed/
-
-# debug information files
-*.dwo
-
-# test output & cache
-Testing/
-.cache/
+# --- 编译缓存 ---
+*.ilk
+*.pdb
+*.idb
