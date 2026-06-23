@@ -1,0 +1,48 @@
+# ============================================================
+#  Qt / C++ 项目 .gitignore
+# ============================================================
+
+# --- 编译产物 ---
+bin/
+build/
+release/
+debug/
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+*.lib
+*.exp
+
+# --- Qt 自动生成文件 ---
+moc_*.cpp
+moc_*.h
+ui_*.h
+qrc_*.cpp
+*.pro.user
+*.pro.user.*
+Makefile
+Makefile.Debug
+Makefile.Release
+.qmake.stash
+
+# --- 目标文件 ---
+*.o
+*.obj
+*.moc
+*.rcc
+
+# --- IDE / 编辑器 ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# --- 编译缓存 ---
+*.ilk
+*.pdb
+*.idb
